@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.user.alfarag</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/zsh</string>
+        <string>/Users/a1/Desktop/5_перенос/magistr/2_new_mag/1_alfa_rag/supervisor.sh</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/a1/Desktop/5_перенос/magistr/2_new_mag/1_alfa_rag</string>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Перезапускать, только если упал (ненулевой выход). При успешном
+         завершении (submission готов) — не перезапускать. -->
+    <key>KeepAlive</key>
+    <dict>
+        <key>SuccessfulExit</key>
+        <false/>
+    </dict>
+
+    <key>ThrottleInterval</key>
+    <integer>20</integer>
+
+    <key>StandardOutPath</key>
+    <string>/Users/a1/Desktop/5_перенос/magistr/2_new_mag/1_alfa_rag/supervisor.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/a1/Desktop/5_перенос/magistr/2_new_mag/1_alfa_rag/supervisor.log</string>
+
+    <key>ProcessType</key>
+    <string>Background</string>
+</dict>
+</plist>

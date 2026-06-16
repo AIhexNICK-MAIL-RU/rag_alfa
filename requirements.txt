@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.24
+torch>=2.1
+transformers>=4.40
+sentence-transformers>=2.7
+rank-bm25>=0.2.2
+accelerate>=0.30
+pyarrow>=15.0
+# опционально, только для локальной валидации метрики Recall-L:
+# bert-score>=0.3.13

@@ -1,0 +1,22 @@
+# Большие модели и кэши (не версионируем)
+models/
+cache/
+__pycache__/
+*.pyc
+
+# Логи и системное
+*.log
+*.err
+.DS_Store
+
+# Промежуточные эксперименты (свипы/варианты) — не нужны в репозитории
+sweep_*.csv
+adapt_*.csv
+test_*.csv
+opt_*.csv
+ext_fill.csv
+
+# Бэкап старого результата
+submission_0p415_old_05b.csv
+submission_ext.csv
+submission_ext_demo.csv
